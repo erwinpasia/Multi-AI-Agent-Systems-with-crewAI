@@ -156,7 +156,7 @@ s3transfer==0.10.1
 schema==0.7.7
 selenium==4.21.0
 semver==3.0.2
-setuptools==70.0.0
+setuptools==84.1.0
 shapely==2.0.4
 shellingham==1.5.4
 six==1.16.0
