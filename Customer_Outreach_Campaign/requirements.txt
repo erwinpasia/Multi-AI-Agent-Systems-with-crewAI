@@ -53,7 +53,7 @@ entrypoints==0.4
 fastapi==0.110.3
 fastavro==1.9.4
 fastjsonschema==2.19.1
-filelock==3.14.0
+filelock==4.3.0
 flatbuffers==24.3.25
 fonttools==4.29.1
 fqdn==1.5.1
